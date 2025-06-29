@@ -1,7 +1,3 @@
-# remotedroid
-
-Dynamic ui project.
-
 ## Tag XML
 -   **Widget di Base e Layout:**
     -   `Text`
