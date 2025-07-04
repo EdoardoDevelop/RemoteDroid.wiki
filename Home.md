@@ -1,1 +1,3 @@
-Welcome to the RemoteDroid wiki!
+# RemoteDroid
+
+Dynamic ui project.
